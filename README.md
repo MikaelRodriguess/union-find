@@ -108,7 +108,9 @@ Na consulta, 3 e 0 estão no mesmo conjunto (SIM), e 4 está sozinho (NAO).
 
 ## Vídeo
 
-Link: 
+Link:
+
+https://youtu.be/814LsBwFqGE
 
 ## Referências
 
